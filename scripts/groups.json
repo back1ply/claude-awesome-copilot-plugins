@@ -680,6 +680,7 @@
     "vscode-ext-localization": "dotnet",
     "vuejs-expert": "web-frontend",
     "web-design-reviewer": "web-frontend",
+    "web-performance-investigation": "coding-agents",
     "webapp-testing": "testing",
     "webmcpify": "ai-agents",
     "wg-code-alchemist": "coding-agents",
