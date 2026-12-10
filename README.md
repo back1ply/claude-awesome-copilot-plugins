@@ -15,7 +15,7 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched �
 
 ## Plugins
 
-49 plugins — 670 skills, 226 agents.
+49 plugins — 671 skills, 226 agents.
 
 | Plugin | Contents | Description |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched �
 | [`extras-devops-ci`](claude-plugins/extras-devops-ci/) | 15 skills, 16 agents | CI/CD, infrastructure, observability and incident response. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-other-languages`](claude-plugins/extras-other-languages/) | 5 skills, 7 agents | Go, Rust, Ruby, PHP, Scala, Clojure, Dart, Swift and C++. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-linux-systems`](claude-plugins/extras-linux-systems/) | 14 skills, 4 agents | Linux and PowerShell administration, shell tooling and local developer utilities. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-copilot-github`](claude-plugins/extras-copilot-github/) | 17 skills | GitHub and Copilot platform workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-copilot-github`](claude-plugins/extras-copilot-github/) | 18 skills | GitHub and Copilot platform workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-codebase-analysis`](claude-plugins/extras-codebase-analysis/) | 16 skills, 1 agent | Understanding an unfamiliar codebase: blueprints, tours and context maps. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-learning-teaching`](claude-plugins/extras-learning-teaching/) | 11 skills, 4 agents | Learning, mentoring, interview prep and career workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-content-media`](claude-plugins/extras-content-media/) | 29 skills, 3 agents | Document conversion, image generation and writing-style tools. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
@@ -88,7 +88,7 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched �
 
 - **`instructions/`** — 196 `*.instructions.md` files scoped by `applyTo:` globs. Claude Code has no glob-scoped context primitive; converting them to skills or `CLAUDE.md` is a lossy judgment call, deferred.
 - **`hooks/`, `workflows/`** — Copilot's event model and GitHub Actions agentic workflows, different runtime.
-- **Unbundled skills** — upstream ships 474 skills and 226 agents, but only 670 skills belong to a curated plugin. Only the bundled ones are here.
+- **Unbundled skills** — upstream ships 475 skills and 226 agents, but only 671 skills belong to a curated plugin. Only the bundled ones are here.
 
 ## Staying in sync with upstream
 
@@ -108,4 +108,4 @@ git config merge.ours.driver true    # .gitattributes already maps README.md to 
 
 Everything under `claude-plugins/` and `.claude-plugin/` is generated — edit `sync.mjs`, not the output. The script self-checks the result and exits non-zero on any structural problem.
 
-Built from upstream content at commit `ff34ff6aa616`.
+Built from upstream content at commit `fd7ed59cc7f0`.

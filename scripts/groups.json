@@ -145,6 +145,7 @@
     "copilot-pr-autopilot": "copilot-github",
     "copilot-sdk": "copilot-github",
     "copilot-spaces": "copilot-github",
+    "copilot-studio-agent-review": "copilot-github",
     "copilot-usage-metrics": "copilot-github",
     "cosmosdb-datamodeling": "data-sql",
     "create-agentsmd": "codebase-analysis",
