@@ -116,6 +116,7 @@
     "centos-linux-expert": "linux-systems",
     "centos-linux-triage": "linux-systems",
     "chrome-devtools": "linux-systems",
+    "chromium-tab-visibility": "coding-agents",
     "cli-mastery": "linux-systems",
     "clojure-interactive-programming": "other-languages",
     "cloud-design-patterns": "coding-agents",
