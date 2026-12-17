@@ -2246,6 +2246,32 @@
     }
   },
   {
+    "name": "kendo-vue-plugin",
+    "description": "Plugin and MCP server that bring Kendo UI for Vue capabilities into AI coding assistants, including component documentation, API references, code generation, accessibility guidance, theming, and layout utilities.",
+    "version": "1.1.1",
+    "author": {
+      "name": "Progress",
+      "url": "https://www.telerik.com/"
+    },
+    "repository": "https://github.com/telerik/ai-plugins",
+    "homepage": "https://www.telerik.com/kendo-vue-ui/components/ai-tools/agentic-ui-generator",
+    "license": "MIT",
+    "keywords": [
+      "kendo",
+      "vue",
+      "kendo-ui-for-vue",
+      "kendo-vue",
+      "mcp",
+      "progress-design-system"
+    ],
+    "source": {
+      "source": "github",
+      "repo": "telerik/ai-plugins",
+      "path": "plugins/kendo-vue-plugin",
+      "sha": "ed0fb85376fad35a8ecf177a6c53a128a3b3f65a"
+    }
+  },
+  {
     "name": "kody",
     "description": "Your agents' cloud for individuals and teams. Search, execute, packages, jobs, credentials, and durable memory through MCP.",
     "version": "1.0.7",
@@ -3161,7 +3187,7 @@
   {
     "name": "radius",
     "description": "Model, visualize, and deploy applications with Radius from the GitHub Copilot app and CLI.",
-    "version": "0.7.1",
+    "version": "0.8.0",
     "author": {
       "name": "Radius",
       "url": "https://radapp.io"
@@ -3182,8 +3208,8 @@
       "source": "github",
       "repo": "radius-project/ai-extensions",
       "path": "plugins/radius",
-      "ref": "radius@0.7.1",
-      "sha": "2c471a2f0596a6da2a15dd3eb0a0192d06c55b8b"
+      "ref": "radius@0.8.0",
+      "sha": "561f2104c00a83dd3efdc1764493a560a87c4462"
     }
   },
   {
@@ -3214,12 +3240,12 @@
   },
   {
     "name": "remotion",
-    "description": "Make videos agentically.",
-    "version": "4.0.536",
+    "description": "Make videos programmatically",
+    "version": "4.0.551",
     "author": {
       "name": "Jonny Burger"
     },
-    "repository": "https://github.com/remotion-dev/cursor-plugin",
+    "repository": "https://github.com/remotion-dev/agent-plugin",
     "homepage": "https://remotion.dev/plugins",
     "license": "Remotion License",
     "keywords": [
@@ -3228,8 +3254,8 @@
     ],
     "source": {
       "source": "github",
-      "repo": "remotion-dev/cursor-plugin",
-      "sha": "a6efec03031ea8ec1e183539ff8df11d96e8f00d"
+      "repo": "remotion-dev/agent-plugin",
+      "sha": "d952c21a03729ad231ab113af6d3cdaeaa1d5ca6"
     }
   },
   {
@@ -4183,6 +4209,32 @@
       "path": "plugins/vulnerwise",
       "ref": "v0.3.0",
       "sha": "88678627b355b0ccf95886acfd79e6a01585a21c"
+    }
+  },
+  {
+    "name": "webmcp",
+    "description": "Teaches coding agents to use the WebMCP tools a web page registers (discover with getTools, call with executeTool on the page's modelContext object) instead of clicking through the page.",
+    "version": "0.2.1",
+    "author": {
+      "name": "hadarge",
+      "url": "https://github.com/hadarge"
+    },
+    "repository": "https://github.com/hadarge/webmcp-agent-skill",
+    "homepage": "https://hadarge.github.io/webmcp-agent-skill/",
+    "license": "MIT",
+    "keywords": [
+      "webmcp",
+      "browser",
+      "agents",
+      "chrome",
+      "skill"
+    ],
+    "source": {
+      "source": "github",
+      "repo": "hadarge/webmcp-agent-skill",
+      "path": "plugin",
+      "ref": "v0.2.1",
+      "sha": "61251520648b1a905981bcb7a8d301884bdc0272"
     }
   },
   {
