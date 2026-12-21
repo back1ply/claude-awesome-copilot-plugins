@@ -1,6 +1,7 @@
 {
   "$comment": "Maps each ported item to a topic bucket: `assignments` covers skills/agents no upstream plugin references (extras-* plugins), `instructions` covers instructions/*.instructions.md (instructions-* plugins). Hand-edit any value to move an item; sync.mjs preserves your choice and only auto-assigns names it has not seen. Valid targets are the bucket names in scripts/sync.mjs.",
   "assignments": {
+    "3d-printing": "coding-agents",
     "accessibility": "web-frontend",
     "accessibility-runtime-tester": "web-frontend",
     "acquire-codebase-knowledge": "codebase-analysis",
