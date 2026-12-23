@@ -15,7 +15,7 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched â€
 
 ## Plugins
 
-49 plugins â€” 674 skills, 225 agents.
+49 plugins â€” 684 skills, 226 agents.
 
 | Plugin | Contents | Description |
 | --- | --- | --- |
@@ -27,11 +27,11 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched â€
 | [`extras-dotnet`](claude-plugins/extras-dotnet/) | 23 skills, 8 agents | .NET, C# and Windows desktop development. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-java-jvm`](claude-plugins/extras-java-jvm/) | 29 skills, 3 agents | Java, Kotlin and Spring development. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-python`](claude-plugins/extras-python/) | 7 skills, 3 agents | Python development, packaging and tooling. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-web-frontend`](claude-plugins/extras-web-frontend/) | 24 skills, 27 agents | Frontend frameworks, UI design, accessibility and CMS platforms. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-web-frontend`](claude-plugins/extras-web-frontend/) | 25 skills, 27 agents | Frontend frameworks, UI design, accessibility and CMS platforms. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-data-sql`](claude-plugins/extras-data-sql/) | 28 skills, 8 agents | SQL, NoSQL, vector databases and data modelling. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-security`](claude-plugins/extras-security/) | 15 skills, 5 agents | Security review, threat modelling, compliance and supply-chain checks. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-devops-ci`](claude-plugins/extras-devops-ci/) | 15 skills, 16 agents | CI/CD, infrastructure, observability and incident response. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-other-languages`](claude-plugins/extras-other-languages/) | 5 skills, 7 agents | Go, Rust, Ruby, PHP, Scala, Clojure, Dart, Swift and C++. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-other-languages`](claude-plugins/extras-other-languages/) | 9 skills, 7 agents | Go, Rust, Ruby, PHP, Scala, Clojure, Dart, Swift and C++. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-linux-systems`](claude-plugins/extras-linux-systems/) | 14 skills, 4 agents | Linux and PowerShell administration, shell tooling and local developer utilities. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-copilot-github`](claude-plugins/extras-copilot-github/) | 18 skills | GitHub and Copilot platform workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-codebase-analysis`](claude-plugins/extras-codebase-analysis/) | 16 skills, 1 agent | Understanding an unfamiliar codebase: blueprints, tours and context maps. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
@@ -39,12 +39,12 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched â€
 | [`extras-content-media`](claude-plugins/extras-content-media/) | 29 skills, 3 agents | Document conversion, image generation and writing-style tools. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-research-analysis`](claude-plugins/extras-research-analysis/) | 7 skills, 4 agents | Research, competitive analysis and reporting. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-ai-agents`](claude-plugins/extras-ai-agents/) | 39 skills, 12 agents | Building agents: MCP servers, prompt engineering, evals and observability. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-docs-writing`](claude-plugins/extras-docs-writing/) | 23 skills, 8 agents | Documentation, specifications and diagrams. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-docs-writing`](claude-plugins/extras-docs-writing/) | 24 skills, 8 agents | Documentation, specifications and diagrams. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-project-planning`](claude-plugins/extras-project-planning/) | 19 skills, 7 agents | Requirements, planning, breakdowns and retrospectives. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-testing`](claude-plugins/extras-testing/) | 8 skills, 7 agents | Test authoring, migration and coverage. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-testing`](claude-plugins/extras-testing/) | 9 skills, 7 agents | Test authoring, migration and coverage. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`extras-gtm-business`](claude-plugins/extras-gtm-business/) | 11 skills | Go-to-market, positioning, pricing and launch playbooks. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-git-workflow`](claude-plugins/extras-git-workflow/) | 14 skills, 3 agents | Commits, branches, code review and refactoring workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
-| [`extras-coding-agents`](claude-plugins/extras-coding-agents/) | 69 skills, 49 agents | General-purpose engineering agents, reviewer personas and assorted skills. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-git-workflow`](claude-plugins/extras-git-workflow/) | 15 skills, 3 agents | Commits, branches, code review and refactoring workflows. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
+| [`extras-coding-agents`](claude-plugins/extras-coding-agents/) | 70 skills, 50 agents | General-purpose engineering agents, reviewer personas and assorted skills. Community skills and agents from github/awesome-copilot that no upstream plugin bundles. |
 | [`instructions-pcf`](claude-plugins/instructions-pcf/) | 17 skills | Coding conventions and best-practice guidance for power Apps Component Framework (PCF) code components. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-salesforce`](claude-plugins/instructions-salesforce/) | 2 skills | Coding conventions and best-practice guidance for salesforce: Apex, Lightning Web Components and Flow. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-power-platform`](claude-plugins/instructions-power-platform/) | 24 skills | Coding conventions and best-practice guidance for power BI, Power Apps, Power Platform and Dataverse. Ported from github/awesome-copilot custom instructions. |
@@ -57,7 +57,7 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched â€
 | [`instructions-data-sql`](claude-plugins/instructions-data-sql/) | 5 skills | Coding conventions and best-practice guidance for sQL, NoSQL, vector databases and data modelling. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-security`](claude-plugins/instructions-security/) | 2 skills | Coding conventions and best-practice guidance for security review, threat modelling, compliance and supply-chain checks. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-devops-ci`](claude-plugins/instructions-devops-ci/) | 8 skills | Coding conventions and best-practice guidance for cI/CD, infrastructure, observability and incident response. Ported from github/awesome-copilot custom instructions. |
-| [`instructions-other-languages`](claude-plugins/instructions-other-languages/) | 20 skills | Coding conventions and best-practice guidance for go, Rust, Ruby, PHP, Scala, Clojure, Dart, Swift and C++. Ported from github/awesome-copilot custom instructions. |
+| [`instructions-other-languages`](claude-plugins/instructions-other-languages/) | 21 skills | Coding conventions and best-practice guidance for go, Rust, Ruby, PHP, Scala, Clojure, Dart, Swift and C++. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-linux-systems`](claude-plugins/instructions-linux-systems/) | 8 skills | Coding conventions and best-practice guidance for linux and PowerShell administration, shell tooling and local developer utilities. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-copilot-github`](claude-plugins/instructions-copilot-github/) | 4 skills | Coding conventions and best-practice guidance for gitHub and Copilot platform workflows. Ported from github/awesome-copilot custom instructions. |
 | [`instructions-codebase-analysis`](claude-plugins/instructions-codebase-analysis/) | 1 skill | Coding conventions and best-practice guidance for understanding an unfamiliar codebase: blueprints, tours and context maps. Ported from github/awesome-copilot custom instructions. |
@@ -86,9 +86,9 @@ Upstream's `plugins/`, `skills/`, `agents/` and everything else are untouched â€
 
 ### Not ported, and why
 
-- **`instructions/`** â€” 196 `*.instructions.md` files scoped by `applyTo:` globs. Claude Code has no glob-scoped context primitive; converting them to skills or `CLAUDE.md` is a lossy judgment call, deferred.
+- **`instructions/`** â€” 197 `*.instructions.md` files scoped by `applyTo:` globs. Claude Code has no glob-scoped context primitive; converting them to skills or `CLAUDE.md` is a lossy judgment call, deferred.
 - **`hooks/`, `workflows/`** â€” Copilot's event model and GitHub Actions agentic workflows, different runtime.
-- **Unbundled skills** â€” upstream ships 478 skills and 225 agents, but only 674 skills belong to a curated plugin. Only the bundled ones are here.
+- **Unbundled skills** â€” upstream ships 487 skills and 226 agents, but only 684 skills belong to a curated plugin. Only the bundled ones are here.
 
 ## Staying in sync with upstream
 
@@ -108,4 +108,4 @@ git config merge.ours.driver true    # .gitattributes already maps README.md to 
 
 Everything under `claude-plugins/` and `.claude-plugin/` is generated â€” edit `sync.mjs`, not the output. The script self-checks the result and exits non-zero on any structural problem.
 
-Built from upstream content at commit `162f673bfd07`.
+Built from upstream content at commit `72b50b3a8e37`.
